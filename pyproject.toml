@@ -1,0 +1,26 @@
+[project]
+name = "Panopticon-FM"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Karol Majek", email = "karolmajek@gmail.com"},
+]
+dependencies = [
+  "torch==2.9.1+cu128",
+  "torchvision==0.24.1+cu128",
+  "xformers>=0.0.33",
+]
+
+[tool.pdm]
+distribution = false
+
+[[tool.pdm.source]]
+name = "pytorch-cuda-extra"
+url = "https://download.pytorch.org/whl/cu128"
+verify_ssl = true
+include_packages = [
+  "torch",
+  "torchvision",
+  "torchaudio",
+  "xformers",
+]
